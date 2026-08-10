@@ -1,0 +1,12 @@
+<Application
+    x:Class="ShippoTracker.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:ShippoTracker"
+    xmlns:converters="using:ShippoTracker.Converters"
+    RequestedTheme="Dark">
+
+    <Application.Resources>
+        <converters:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+    </Application.Resources>
+</Application>
