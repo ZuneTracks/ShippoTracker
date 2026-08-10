@@ -16,7 +16,7 @@ namespace ShippoTracker.Services
     public class ShippoService
     {
         private const string ApiBaseUrl = "https://api.goshippo.com/tracks/";
-        private const string ApiKey = "your_shippo_api_key_here";
+        private const string ApiKey = "shippo_test_6c13e2b364674eb955bbc2482c4f23f93bf81957";
 
         private static readonly HttpClient _httpClient = new HttpClient();
 
